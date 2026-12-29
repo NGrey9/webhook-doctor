@@ -53,10 +53,17 @@ webhook-doctor v1.0.0 — Target: http://127.0.0.1:8790/webhooks/standard
 RESULT: 6/6 CHECKS PASSED
 ```
 
-## Want the Pre-Hardened Server?
+## Want the Pre-Hardened Server or Drop-In AI Coding Agent Skills?
 
-`webhook-doctor` is free and MIT-licensed. If you want the complete zero-dependency Node.js 20+ **Webhook & SaaS Entitlement Engine** (Standard Webhooks for Polar/Svix/Clerk/Resend, Stripe multi-`v1`, GitHub, retry-safe replay guard, native Ed25519 offline licenses, token-bucket/seat quotas, and serialized SHA-256 billing ledger — `12/12` unit + `39/39` adversarial tests passing):
+`webhook-doctor` is free and MIT-licensed. If you want drop-in offline **AI Coding Agent Skills (`SKILL.md` for Claude Code, Cursor, Codex, Antigravity)** or our complete zero-dependency Node.js 20+ **Webhook & SaaS Entitlement Engine** (Standard Webhooks for Polar/Svix/Clerk/Resend, Stripe multi-`v1`, GitHub, retry-safe replay guard, native Ed25519 offline licenses, token-bucket/seat quotas, and serialized SHA-256 billing ledger — `12/12` unit + `39/39` adversarial tests passing):
 
-- **All Live Engineering Demos & Zero-Dep Production Kits:** https://ngrey9.github.io/nhannt-studio/#kits
+- **Agent Skill — Node.js 20 Security & Webhook Hardener (`$19` one-time):** https://buy.polar.sh/polar_cl_9TbaDDUEnKmcyPo0uA4CeBXohVeT9X7JMDyee21nswe
+- **3-Skill Agent Bundle — EU Compliance + MCP Firewall + Node Security (`$49` one-time):** https://buy.polar.sh/polar_cl_Td1WtmKVToRjIFQQI0XTD8LRk4rgYmHoTFnj212hpuy
 - **Webhook & SaaS Entitlement Engine v1 (`$79` one-time):** https://buy.polar.sh/polar_cl_bMP4vRGXqSzNbqycK51WN9j3GtiO715zL8iKq3UzOlZ
 - **Complete 5-Kit Studio Bundle (`$229` one-time — all 5 zero-dep kits):** https://buy.polar.sh/polar_cl_XTUO5vLX8zNvI6GV689cEbZl8ZfvKdPWxYOHB2GVFe3
+- **All Live Engineering Demos & Zero-Dep Production Kits:** https://ngrey9.github.io/nhannt-studio/#kits
+
+## Sibling Zero-Dependency MIT Security CLIs
+
+- [`NGrey9/mcp-firewall-check`](https://github.com/NGrey9/mcp-firewall-check) — Offline MCP 2025-03-26 tool-poisoning & transport security auditor with OASIS SARIF 2.1.0 CI output (`0` deps).
+- [`NGrey9/gha-ai-guard`](https://github.com/NGrey9/gha-ai-guard) — Offline GitHub Actions & AI-agent workflow security auditor with OASIS SARIF 2.1.0 CI output (`0` deps).
