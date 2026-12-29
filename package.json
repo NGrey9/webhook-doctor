@@ -1,0 +1,20 @@
+{
+  "name": "webhook-doctor",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 20+ CLI to audit local webhook and license endpoints against 6 real production security attacks.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "webhook-doctor": "./webhook-doctor.mjs"
+  },
+  "exports": {
+    ".": "./webhook-doctor.mjs"
+  },
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "author": "Thanh Nhan Nguyen (NhanNT Studio)"
+}
